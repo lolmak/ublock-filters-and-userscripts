@@ -1,4 +1,5 @@
 ! Отключает рекламу в Яндекс Почте
 mail.yandex.ru###js-mail-layout-content-header > div:nth-of-type(2)
 mail.yandex.ru###js-mail-layout > div:has-text(Отключить рекламу) > div:has-text(Отключить рекламу)
-mail.yandex.ru##div[id^="js-mail-layout-content-header"] > div:nth-of-type(3)
+mail.yandex.ru##div[id^="js-mail-layout-content-header"]:has(> div:nth-of-type(2)[class^="styles"]) > div:nth-of-type(3)
+mail.yandex.ru##div[id^="js-mail-layout-content-header"]:not(:has(> div:nth-of-type(2)[class^="styles"])) > div:nth-of-type(2)
