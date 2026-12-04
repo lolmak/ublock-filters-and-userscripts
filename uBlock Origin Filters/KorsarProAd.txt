@@ -1,0 +1,2 @@
+! Удаляет рекламу на сайте korsars.pro
+korsars.pro##div[id^="pc_"]:has(div[id^="mc_class_"]) + center
